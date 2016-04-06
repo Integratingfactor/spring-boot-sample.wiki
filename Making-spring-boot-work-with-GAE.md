@@ -26,3 +26,6 @@ It seems authentication information is not getting persisted with http session.
 Also, CSRF token is getting error.
 
 So, it seems like some caching is happening, need to figure that out and disable that.
+
+### Ok, upon comparing with pure appengine project, where _ah_session objects are persistet by appengine container, there is no such front end intelligence on flxible environment deployments.
+Hence, need to implement a custom fileter, e.g. [Spring Session - Spring Boot](http://docs.spring.io/spring-session/docs/current/reference/html5/guides/boot.html) example. More details about this are at [Spring Session](http://docs.spring.io/spring-session/docs/current/reference/html5/) and will need to use that example to implement something for GAE/memcache solution.

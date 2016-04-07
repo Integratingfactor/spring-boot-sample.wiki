@@ -44,3 +44,14 @@ Trying out with native low level direct datastore access now, just to see.
 Currently stuck at this. As per API management on google clout console, datastore API only has v1beta1 and v1beta2. There is no mention on v1beta3, so still searching.
 
 Also, gcloud sdk utility has too many bugs, for e.g., name of env variable set by it for local datastore is different from what actual JAVA Datastore library expects.
+
+finally got local datastore working. However GAE/GCE deployment is still showing error about API not being enabled.
+
+Looking at the docker container for an instance, don't see any environment variable set for any API credentials etc:
+```
+["GAE_APPENGINE_HOSTNAME=if-idp-services.appspot.com","GAE_LONG_APP_ID
+=if-idp-services","GAE_MINOR_VERSION=391919449663364506","GAE_MODULE_NAME=default","GAE_MODULE_VERSION=20160407t000
+209","GAE_PARTITION=s","GAE_VM=true","MODULE_YAML_PATH=app.yaml","SERVER_SOFTWARE=Google App Engine/1.9.35","APPENG
+INE_LOADBALANCER=","APPENGINE_LOADBALANCER_IP=","USE_MVM_AGENT=true","GAE_MODULE_INSTANCE=0","GAE_AFFINITY=true","D
+EBIAN_FRONTEND=noninteractive","PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin"]
+```

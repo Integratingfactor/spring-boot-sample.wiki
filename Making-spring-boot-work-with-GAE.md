@@ -34,3 +34,8 @@ Using xmemcached client, with memcached daemon for saving/reading http session, 
 
 * need adding spring-session depenency
 * need implementing memcache based session repository
+
+### ERRR - memcache is not shared cache, so it does not help with multi instances
+Tries using datastore, but then Objectify cannot be used because that requires google sdk API, which is not available with flex environment.
+
+Trying out with native low level direct datastore access now, just to see.

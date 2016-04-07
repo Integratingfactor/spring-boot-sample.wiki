@@ -39,3 +39,8 @@ Using xmemcached client, with memcached daemon for saving/reading http session, 
 Tries using datastore, but then Objectify cannot be used because that requires google sdk API, which is not available with flex environment.
 
 Trying out with native low level direct datastore access now, just to see.
+
+### com.google.datastore.v1beta3.client.DatastoreException: The Cloud Datastore API is not enabled for the project if-idp-services, code=FAILED_PRECONDITION
+Currently stuck at this. As per API management on google clout console, datastore API only has v1beta1 and v1beta2. There is no mention on v1beta3, so still searching.
+
+Also, gcloud sdk utility has too many bugs, for e.g., name of env variable set by it for local datastore is different from what actual JAVA Datastore library expects.

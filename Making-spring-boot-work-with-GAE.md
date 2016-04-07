@@ -29,3 +29,8 @@ So, it seems like some caching is happening, need to figure that out and disable
 
 ### Ok, upon comparing with pure appengine project, where _ah_session objects are persistet by appengine container, there is no such front end intelligence on flxible environment deployments.
 Hence, need to implement a custom fileter, e.g. [Spring Session - Spring Boot](http://docs.spring.io/spring-session/docs/current/reference/html5/guides/boot.html) example. More details about this are at [Spring Session](http://docs.spring.io/spring-session/docs/current/reference/html5/) and [Next Generation Session Management with Spring Session](http://www.infoq.com/articles/Next-Generation-Session-Management-with-Spring-Session). We will need to use that example to implement something for GAE/memcache solution.
+
+Using xmemcached client, with memcached daemon for saving/reading http session, including security context.
+
+* need adding spring-session depenency
+* need implementing memcache based session repository

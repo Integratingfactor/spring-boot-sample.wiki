@@ -55,3 +55,6 @@ Looking at the docker container for an instance, don't see any environment varia
 INE_LOADBALANCER=","APPENGINE_LOADBALANCER_IP=","USE_MVM_AGENT=true","GAE_MODULE_INSTANCE=0","GAE_AFFINITY=true","D
 EBIAN_FRONTEND=noninteractive","PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin"]
 ```
+
+## WOW!!! Google has a blog to enable v1beta3 API, but actual cloud console does not have that!!!!
+[Link to blog post to enable Datastore v1beta3 API](https://cloudplatform.googleblog.com/2016/04/Google-Cloud-Datastore-gets-faster-cross-platform-API.html)
